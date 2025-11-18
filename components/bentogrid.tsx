@@ -39,7 +39,6 @@ export default function BentoGrid() {
       ref={gridRef}
     >
       <div className="bento-grid grid grid-cols-1 md:grid-cols-[28%_1fr] w-full md:h-[500px] gap-4">
-        {/* Left column - 2 items stacked */}
         <div className="grid grid-rows-[334px_160px] gap-4 h-auto md:h-[500px]">
           <div className="grid-item bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
             <div className="flex items-center h-full justify-center">
@@ -51,9 +50,6 @@ export default function BentoGrid() {
                   alt="Background decoration"
                   className="w-[112px] h-[184px] object-fill transition-transform duration-300 group-hover:scale-110"
                 />
-                <p className="text-gray-400 mt-4 text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                  LOGOIPSUM
-                </p>
               </div>
             </div>
           </div>
@@ -74,8 +70,6 @@ export default function BentoGrid() {
             </div>
           </div>
         </div>
-
-        {/* Right column - 1 item on top, 2 items on bottom */}
         <div className="grid grid-rows-[224px_1fr] gap-4 h-auto md:h-[500px]">
           <div className="grid-item bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
             <div className="flex items-center justify-center h-full">
@@ -93,8 +87,6 @@ export default function BentoGrid() {
               </div>
             </div>
           </div>
-
-          {/* Bottom row - 2 items side by side */}
           <div className="grid grid-cols-1 sm:grid-cols-[60%_40%] gap-4">
             <div className="grid-item h-[250px] md:h-full bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
               <div className="h-full flex flex-col justify-center items-center w-full">

@@ -48,9 +48,7 @@ export default function AILandingPage() {
       className="min-h-screen bg-black text-white overflow-x-hidden"
       ref={heroRef}
     >
-      {/* Hero Section */}
-       <section className="relative min-h-screen md:min-h-screen flex items-center justify-center overflow-hidden">
-        {/* Animated SVG Circles */}
+      <section className="relative min-h-screen md:min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 flex items-end justify-center pointer-events-none overflow-hidden">
           <div className="relative w-full h-full md:h-full min-h-screen md:min-h-screen flex items-end justify-center">
             <svg
@@ -66,7 +64,6 @@ export default function AILandingPage() {
               preserveAspectRatio="xMidYMax slice"
             >
               <g clipPath="url(#a)">
-                {/* Largest circle - slowest animation */}
                 <circle
                   cx="740.5"
                   cy="874.5"
@@ -84,8 +81,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* Second largest circle */}
                 <circle
                   cx="740.5"
                   cy="874.5"
@@ -102,8 +97,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* Third circle */}
                 <circle
                   cx="740.5"
                   cy="874.5"
@@ -120,8 +113,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* Fourth circle */}
                 <circle
                   cx="740.5"
                   cy="840.5"
@@ -138,8 +129,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* Fifth circle */}
                 <circle
                   cx="740.5"
                   cy="781.5"
@@ -156,8 +145,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* Sixth circle */}
                 <circle
                   cx="740.5"
                   cy="715.5"
@@ -174,8 +161,6 @@ export default function AILandingPage() {
                     }px)`,
                   }}
                 />
-
-                {/* White glow circle - fastest movement */}
                 <g filter="url(#b)">
                   <circle
                     cx="752"
@@ -194,8 +179,6 @@ export default function AILandingPage() {
                     }}
                   />
                 </g>
-
-                {/* Purple accent circle */}
                 <g filter="url(#c)">
                   <circle
                     cx="1032.5"
@@ -264,7 +247,6 @@ export default function AILandingPage() {
           </div>
         </div>
 
-        {/* Hero Content */}
         <div
           className="relative z-10 text-center px-4 max-w-4xl mx-auto"
           ref={titleRef}
@@ -306,10 +288,7 @@ export default function AILandingPage() {
             }`}
             style={{ transitionDelay: "900ms" }}
           >
-            {/* Shine effect on hover */}
             <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"></span>
-
-            {/* Button text */}
             <span className="relative flex items-center gap-2">
               Start A Project
               <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">
@@ -319,8 +298,6 @@ export default function AILandingPage() {
           </button>
         </div>
       </section>
-
-      {/* Scroll Text Section */}
       <section className="py-20 px-4 max-w-6xl mx-auto" ref={scrollTextRef}>
         <div className="scroll-text text-2xl sm:text-3xl md:text-4xl leading-relaxed font-medium">
           <p
