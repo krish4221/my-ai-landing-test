@@ -38,36 +38,46 @@ export default function BentoGrid() {
       className="py-20 px-4 max-w-6xl mx-auto bg-black text-white"
       ref={gridRef}
     >
-      <div className="bento-grid flex flex-col md:flex-row w-full md:h-[500px] gap-4">
-        {/* Large item - Left column on desktop, full width on mobile */}
-        <div className="w-full md:w-[28%] h-auto md:h-[500px] flex flex-col gap-4 rounded-2xl">
-          <div className="grid-item w-full h-[250px] md:h-[334px] bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 cursor-pointer group">
+      <div className="bento-grid grid grid-cols-1 md:grid-cols-[28%_1fr] w-full md:h-[500px] gap-4">
+        {/* Left column - 2 items stacked */}
+        <div className="grid grid-rows-[334px_160px] gap-4 h-auto md:h-[500px]">
+          <div className="grid-item bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
             <div className="flex items-center h-full justify-center">
-              <Image
-                height={100}
-                width={400}
-                src="/logoipsum2.png"
-                alt="Background decoration"
-                className="w-[112px] h-[184px] object-fill"
-              />
+              <div className="flex flex-col items-center">
+                <Image
+                  height={100}
+                  width={400}
+                  src="/logoipsum2.png"
+                  alt="Background decoration"
+                  className="w-[112px] h-[184px] object-fill transition-transform duration-300 group-hover:scale-110"
+                />
+                <p className="text-gray-400 mt-4 text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                  LOGOIPSUM
+                </p>
+              </div>
             </div>
           </div>
-          <div className="grid-item w-full h-[160px] bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 cursor-pointer group">
+          <div className="grid-item bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
             <div className="flex justify-center items-center h-full">
-              <Image
-                height={100}
-                width={400}
-                src="/logoipsum3.png"
-                alt="Background decoration"
-                className="object-fill h-[80px] w-[156px]"
-              />
+              <div className="flex flex-col items-center">
+                <Image
+                  height={100}
+                  width={400}
+                  src="/logoipsum3.png"
+                  alt="Background decoration"
+                  className="object-fill h-[80px] w-[156px] transition-transform duration-300 group-hover:scale-110"
+                />
+                <p className="text-gray-400 mt-4 text-xs opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                  LOGOIPSUM
+                </p>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* Right column on desktop, full width on mobile */}
-        <div className="w-full md:w-[70%] h-auto md:h-[500px] flex flex-col gap-4">
-          <div className="grid-item w-full h-[200px] md:h-[224px] bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 cursor-pointer group">
+        {/* Right column - 1 item on top, 2 items on bottom */}
+        <div className="grid grid-rows-[224px_1fr] gap-4 h-auto md:h-[500px]">
+          <div className="grid-item bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
             <div className="flex items-center justify-center h-full">
               <div className="w-[80%] text-center">
                 <Image
@@ -75,7 +85,7 @@ export default function BentoGrid() {
                   width={400}
                   src="/logoipsum.png"
                   alt="Background decoration"
-                  className="w-full object-fill"
+                  className="w-full object-fill transition-transform duration-300 group-hover:scale-110"
                 />
                 <p className="text-gray-400 mt-4 text-xs group-hover:text-white transition-colors duration-300">
                   LOGOIPSUM
@@ -84,30 +94,30 @@ export default function BentoGrid() {
             </div>
           </div>
 
-          {/* Bottom row - stacks on mobile, side by side on tablet+ */}
-          <div className="flex flex-col sm:flex-row w-full gap-4">
-            <div className="grid-item w-full sm:w-[60%] h-[250px] md:h-[270px] bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 cursor-pointer group">
+          {/* Bottom row - 2 items side by side */}
+          <div className="grid grid-cols-1 sm:grid-cols-[60%_40%] gap-4">
+            <div className="grid-item h-[250px] md:h-full bg-zinc-900 rounded-2xl p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
               <div className="h-full flex flex-col justify-center items-center w-full">
                 <Image
                   height={200}
                   width={400}
                   src="/logoipsum4.png"
                   alt="Background decoration"
-                  className="w-[205px] object-fill"
+                  className="w-[205px] object-fill transition-transform duration-300 group-hover:scale-110"
                 />
                 <p className="text-gray-400 mt-4 text-xs group-hover:text-white transition-colors duration-300">
                   LOGOIPSUM
                 </p>
               </div>
             </div>
-            <div className="grid-item w-full sm:w-[40%] h-[250px] md:h-[270px] rounded-2xl bg-zinc-900 p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 cursor-pointer group">
+            <div className="grid-item h-[250px] md:h-full rounded-2xl bg-zinc-900 p-8 hover:bg-zinc-800 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-zinc-700/50 cursor-pointer group">
               <div className="h-full flex flex-col justify-center items-center w-full">
                 <Image
                   height={200}
                   width={400}
                   src="/logoipsum5.png"
                   alt="Background decoration"
-                  className="w-[131px] h-[131px] object-fill"
+                  className="w-[131px] h-[131px] object-fill transition-transform duration-300 group-hover:scale-110"
                 />
                 <p className="text-gray-400 mt-4 text-xs group-hover:text-white transition-colors duration-300">
                   LOGOIPSUM
